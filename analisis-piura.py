@@ -106,6 +106,9 @@ plt.tight_layout()
 plt.savefig(f"grafico_{CARPETA}_2026.png")
 plt.show()
 
+datos["region"] = REGION
+datos.to_csv(f"resultado_{CARPETA}_2026.csv", index=False)
+
 
 # 7. GUARDAR
 
