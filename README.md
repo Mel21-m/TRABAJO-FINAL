@@ -6,7 +6,7 @@ Este es un prototipo de pipeline de datos que integra información climática y 
 | Usuario | Alumno | Región |
 |---|---|---|
 | @camote11 | Sánchez Cáceres Danuska Brunela | Cusco |
-| @Mel21-m || Meneses Miguel Melany Margot | Piura |
+| @Mel21-m | Meneses Miguel Melany Margot | Piura |
 | @Frdiazb | Diaz Barbosa Francisco Roberto | La Libertad |
 | @alexb2k | Bustamante Bustamante Alex Kelvin | Ica |
 
@@ -15,5 +15,5 @@ Este es un prototipo de pipeline de datos que integra información climática y 
 | Dato | Fuente | Archivo |
 | --- | --- | --- |
 | Índice Costero El Niño | IMARPE | ICEN.txt |
-| Clima (temperatura y precipitación) | SENAMHI | carpetas data_<region>/ |
+| Clima (temperatura y precipitación) | SENAMHI | carpetas data_<'region'>/ |
 | Arribos a hospedajes | MINCETUR | datos-completos-turismo-ocupabilidad.cvs |
