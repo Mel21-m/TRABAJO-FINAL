@@ -3,10 +3,10 @@ Este es un prototipo de pipeline de datos que integra información climática y 
 
 ## Integrantes 
 
-| Usuario | Alumno | Región |
+| Usuario | Alumno | Regiones |
 |---|---|---|
 | @camote11 | Sánchez Cáceres Danuska Brunela | Cusco |
-| @Mel21-m | Meneses Miguel Melany Margot | Piura |
+| @Mel21-m | Meneses Miguel Melany Margot | Piura y Ancash |
 | @Frdiazb | Diaz Barbosa Francisco Roberto | La Libertad |
 | @alexb2k | Bustamante Bustamante Alex Kelvin | Ica |
 
