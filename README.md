@@ -21,3 +21,9 @@ Este es un prototipo de pipeline de datos que integra información climática y 
 - El análisis usa pocos meses por región, por lo que las correlaciones son exploratorias y no demuestran causalidad.
 - El turismo también depende de otros factores además del clima.
 - El clima regional es el promedio de las estaciones disponibles.
+
+## Cómo ejecutarlo
+---python
+pip install -r requirements.txt
+Ejecutar el siguiente código en la terminal:
+streamlit run dashboard.py
