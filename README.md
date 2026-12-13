@@ -1,5 +1,5 @@
 # El Fenómeno del Niño y el turismo en el Perú 
-Este es un prototipo de pipeline de datos que integra información climática y turística para analizar la relación entre el Fenómeno del Niño 2026 y la variación del turismo en Piura, La Libertad, Ica y Cusco.
+Este es un prototipo de pipeline de datos que integra información climática y turística para analizar la relación entre el Fenómeno del Niño 2026 y la variación del turismo en Piura, La Libertad, Ica, Cusco, Tumbes, Ancash y Loreto.
 
 ## Integrantes 
 
