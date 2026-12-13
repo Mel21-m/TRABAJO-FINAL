@@ -1,16 +1,26 @@
 import glob
+import os
 import pandas as pd
 import streamlit as st
 
 st.set_page_config(page_title="El Niño y turismo", layout="wide")
 st.title("El Fenómeno del Niño y el turismo en el Perú - 2026")
 
-archivos = glob.glob("resultado_*_2026.csv")
+# buscar los CSV junto a este archivo (funciona local y en Streamlit Cloud)
+carpeta = os.path.dirname(os.path.abspath(__file__))
+archivos = glob.glob(os.path.join(carpeta, "resultado_*_2026.csv"))
 if not archivos:
     st.error("No encontré archivos resultado_*_2026.csv en esta carpeta.")
     st.stop()
 
-datos = pd.concat([pd.read_csv(f) for f in archivos], ignore_index=True)
+# la región se saca del nombre del archivo: resultado_la_libertad_2026.csv -> La Libertad
+lista = []
+for f in archivos:
+    df = pd.read_csv(f)
+    nombre = os.path.basename(f).replace("resultado_", "").replace("_2026.csv", "")
+    df["region"] = nombre.replace("_", " ").title()
+    lista.append(df)
+datos = pd.concat(lista, ignore_index=True)
 
 # Selector de región
 region = st.sidebar.selectbox("Región", sorted(datos["region"].unique()))
@@ -42,4 +52,4 @@ st.bar_chart(d[["cambio_total_%", "cambio_extranjeros_%"]], stack=False)
 
 # Comparación entre regiones
 st.subheader("Comparación entre regiones (cambio total %)")
-st.line_chart(datos.pivot(index="mes", columns="region", values="cambio_total_%"))
+st.line_chart(datos.pivot_table(index="mes", columns="region", values="cambio_total_%"))
