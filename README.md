@@ -27,3 +27,6 @@ Este es un prototipo de pipeline de datos que integra información climática y 
 pip install -r requirements.txt
 Ejecutar el siguiente código en la terminal:
 python -m streamlit run dashboard.py
+
+## Dashboard
+https://trabajo-final-aps3borrdjynehnuhgqnkj.streamlit.app/
