@@ -48,14 +48,14 @@ icen = icen[icen["anio"] == 2026]
 # 3. TURISMO (arribos a hospedajes de Cusco)
 
 hospedajes = pd.read_csv("datos-completos-turismo-ocupabilidad.csv", sep=";")
-piura = hospedajes[hospedajes["DES_DEPA"] == "Piura"]
+region = hospedajes[hospedajes["DES_DEPA"] == REGION]
 
 # Separar 2025 y 2026. Comparar cada mes de 2026 con el mismo mes de 2025
 # porque el turismo cambia por temporada (agosto siempre es alto).
-t2025 = piura[piura["anio"] == 2025][["mes", "N_ARRIMES", "N_ARRIMESEXT"]]
+t2025 = region[region["anio"] == 2025][["mes", "N_ARRIMES", "N_ARRIMESEXT"]]
 t2025.columns = ["mes", "total_2025", "extranjeros_2025"]
 
-t2026 = piura[piura["anio"] == 2026][["mes", "N_ARRIMES", "N_ARRIMESEXT"]]
+t2026 = region[region["anio"] == 2026][["mes", "N_ARRIMES", "N_ARRIMESEXT"]]
 t2026.columns = ["mes", "total_2026", "extranjeros_2026"]
 
 turismo = pd.merge(t2025, t2026, on="mes")

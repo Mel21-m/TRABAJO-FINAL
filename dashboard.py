@@ -1,6 +1,7 @@
 import glob
 import os
 import pandas as pd
+import os
 import streamlit as st
 
 st.set_page_config(page_title="El Niño y turismo", layout="wide")
@@ -14,6 +15,14 @@ if not archivos:
     st.stop()
 
 # la región se saca del nombre del archivo: resultado_la_libertad_2026.csv -> La Libertad
+lista = []
+for f in archivos:
+    df = pd.read_csv(f)
+    nombre = os.path.basename(f).replace("resultado_", "").replace("_2026.csv", "")
+    df["region"] = nombre.replace("_", " ").title()
+    lista.append(df)
+datos = pd.concat(lista, ignore_index=True)
+
 lista = []
 for f in archivos:
     df = pd.read_csv(f)
