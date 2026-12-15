@@ -1,7 +1,8 @@
 import glob
 import pandas as pd
 import matplotlib.pyplot as plt
-REGIONES = {"Provincia": "provincia"}
+REGION = "Cusco"
+CARPETA = "cusco"
 
 # 1. CLIMA (CSV por hora de SENAMHI -> una fila por mes)
 
@@ -105,8 +106,7 @@ plt.show()
 
 # 7. GUARDAR
 
-datos.to_csv("resultado_cusco_2026.csv", index=False)
-print("\nListo: resultado_cusco_2026.csv y grafico_cusco_2026.png")
-
-datos["region"] = REGION
 datos.to_csv(f"resultado_{CARPETA}_2026.csv", index=False)
+print(f"\nListo: resultado_{CARPETA}_2026.csv y grafico_{CARPETA}_2026.png")
+
+plt.show()
