@@ -8,6 +8,7 @@ Este es un prototipo de pipeline de datos que integra información climática y 
 | @camote11 | Sánchez Cáceres Danuska Brunela | Cusco y Tumbes |
 | @Mel21-m | Meneses Miguel Melany Margot | Piura y Ancash |
 | @Frdiazb | Diaz Barbosa Francisco Roberto | La Libertad y Loreto |
+| @alexb2k | Bustamante Bustamante Alex Kelvin | Ica |
 
 ## Fuentes de datos
 
